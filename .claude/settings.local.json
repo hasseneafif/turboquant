@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -l turboquant-semantic-search.skill)",
+      "Bash(unzip -p turboquant-semantic-search.skill turboquant-semantic-search/SKILL.md)",
+      "Bash(unzip -p turboquant-semantic-search.skill turboquant-semantic-search/references/turboquant_theory.md)",
+      "Bash(unzip -p turboquant-semantic-search.skill turboquant-semantic-search/references/frontend_design.md)",
+      "Bash(curl -s https://pypi.org/pypi/turboquant-vectors/json)",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s https://api.github.com/search/repositories?q=turboquant-vectors)",
+      "Bash(curl -s https://api.github.com/repos/back2matching/turboquant-vectors)",
+      "Bash(curl -s https://api.github.com/repos/back2matching/turboquant-vectors/contents/)",
+      "Bash(curl -s https://api.github.com/repos/back2matching/turboquant-vectors/contents/turboquant_vectors)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/back2matching/turboquant-vectors/main/turboquant_vectors/core.py\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/back2matching/turboquant-vectors/main/turboquant_vectors/_rotation.py\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/back2matching/turboquant-vectors/main/turboquant_vectors/__init__.py\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/back2matching/turboquant-vectors/main/turboquant_vectors/private.py\")",
+      "Bash(curl -s https://api.github.com/repos/back2matching/turboquant-vectors/contents/tests)",
+      "Bash(curl -s \"https://api.github.com/repos/back2matching/turboquant-vectors/issues?state=all&per_page=20\")",
+      "Bash(python -c \"import json,sys; issues=json.load\\(sys.stdin\\); [print\\(f''''#{i[number]} [{i[state]}] {i[title]}''''\\) for i in issues]\")",
+      "Bash(find d:/Data/Vibe-projects/playground/google-turboquant-app/ -type f -not -path */node_modules/* -not -path */.git/* -not -path */__pycache__/* -not -path *.pyc)",
+      "Bash(unzip -p turboquant-semantic-search.skill turboquant-semantic-search/references/turboquant_paper.html)",
+      "Bash(pip install:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}
