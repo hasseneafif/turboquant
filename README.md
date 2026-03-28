@@ -2,6 +2,10 @@
 
 A full-stack demo showcasing **TurboQuant** (Google's ICLR 2026 data-oblivious vector quantization algorithm) with a side-by-side comparison against FAISS Product Quantization and exact brute-force search.
 
+
+![TurboQuant](https://i.imgur.com/N5KtB4S.png)
+
+
 The core `turboquant/` library is a **faithful, from-scratch implementation** of the paper ([arXiv:2504.19874](https://arxiv.org/abs/2504.19874)) — including the QJL residual correction stage that existing community packages omit entirely.
 
 ---
